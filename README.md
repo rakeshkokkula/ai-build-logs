@@ -17,7 +17,7 @@ Saw a reel? Find it below 👇
 
 | Reel | Project | Code |
 |---|---|---|
-| 🏝️ **3D restaurant website in 1 chat** | 3D restaurant table booking site (React + Three.js) | Coming soon |
+| 🏝️ **3D restaurant website in 1 chat** | 3D restaurant table booking site (React + Three.js) | [3d-restaurant-booking](https://github.com/rakeshkokkula/3d-restaurant-booking) |
 
 ---
 
