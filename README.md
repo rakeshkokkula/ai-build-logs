@@ -18,7 +18,7 @@ Saw a reel? Find it below 👇
 | Reel | Project | Code |
 |---|---|---|
 | 🏝️ **3D restaurant website in 1 chat** | 3D restaurant table booking site (React + Three.js) | [3d-restaurant-booking](https://github.com/rakeshkokkula/3d-restaurant-booking) |
-| 🚶‍♂️ **My career as a 3D walk** | Scroll-story portfolio: my avatar walks from college through every company (React + Three.js) | [portfolio-3d](https://github.com/rakeshkokkula/portfolio-3d) |
+| 🚶‍♂️ **My career as a 3D walk** | Scroll-story portfolio: my avatar walks from college through every company (React + Three.js) | [portfolio-3d](https://github.com/rakeshkokkula/portfolio-3d) · [🌐 Live site](https://rakeshkokkula.github.io/portfolio-3d/) |
 
 ---
 
