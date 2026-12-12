@@ -22,6 +22,7 @@ Saw a reel? Find it below 👇
 | 💍 **3D wedding invitation website** | Telugu wedding invite: envelope opening, lantern sky, temple gopuram and pillared corridor on scroll, countdown, events, RSVP (Three.js) | [wedding-invite](https://github.com/rakeshkokkula/wedding-invite) · [🌐 Live site](https://rakeshkokkula.github.io/wedding-invite/) |
 | 🌶️ **Ops software like a strategy game** | Panta: 3D Telangana farm-to-cold-chain control room — paddy, chilli, mandi, cold storage and mango market on one live map, with trucks you can follow (React + Three.js) | [farm-to-cold-chain](https://github.com/rakeshkokkula/farm-to-cold-chain) · [🌐 Live site](https://rakeshkokkula.github.io/farm-to-cold-chain/) |
 | ✂️ **Auto clips from live streams** | livecliper: records a Twitch/YouTube stream, spots chat spikes and cuts 9:16 clips with captions, hooks and titles, all on your own PC (Python + ffmpeg + Whisper) | [livecliper](https://github.com/rakeshkokkula/livecliper) |
+| 🗣️ **Free Telugu text-to-speech API** | FreeTTS: free TTS tiers (Azure, Google, Sarvam, Gemini, ElevenLabs) behind one OpenAI-compatible endpoint, with failover and usage caps. Telugu + 8 more languages, runs on your PC (Node.js) | [freetts](https://github.com/rakeshkokkula/freetts) · [🌐 Website](https://rakeshkokkula.github.io/freetts/) |
 
 ---
 
