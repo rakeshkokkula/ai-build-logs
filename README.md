@@ -17,7 +17,7 @@ Saw a reel? Find it below 👇
 
 | Reel | Project | Code |
 |---|---|---|
-| 🏝️ **3D restaurant website in 1 chat** | 3D restaurant table booking site (React + Three.js) | [3d-restaurant-booking](https://github.com/rakeshkokkula/3d-restaurant-booking) |
+| 🏝️ **3D restaurant website in 1 chat** | 3D restaurant table booking site (React + Three.js) | [3d-restaurant-booking](https://github.com/rakeshkokkula/3d-restaurant-booking) · [🌐 Live site](https://rakeshkokkula.github.io/3d-restaurant-booking/) |
 | 🚶‍♂️ **My career as a 3D walk** | Scroll-story portfolio: my avatar walks from college through every company (React + Three.js) | [portfolio-3d](https://github.com/rakeshkokkula/portfolio-3d) · [🌐 Live site](https://rakeshkokkula.github.io/portfolio-3d/) |
 | 💍 **3D wedding invitation website** | Telugu wedding invite: envelope opening, lantern sky, temple gopuram and pillared corridor on scroll, countdown, events, RSVP (Three.js) | [wedding-invite](https://github.com/rakeshkokkula/wedding-invite) · [🌐 Live site](https://rakeshkokkula.github.io/wedding-invite/) |
 | 🌶️ **Ops software like a strategy game** | Panta: 3D Telangana farm-to-cold-chain control room — paddy, chilli, mandi, cold storage and mango market on one live map, with trucks you can follow (React + Three.js) | [farm-to-cold-chain](https://github.com/rakeshkokkula/farm-to-cold-chain) · [🌐 Live site](https://rakeshkokkula.github.io/farm-to-cold-chain/) |
