@@ -12,6 +12,7 @@ Saw a reel? Find it below 👇
 | Reel | What you get | Guide |
 |---|---|---|
 | 🔥 **Free GPU server on Kaggle** | Your own free AI API (Qwen 3.6 Coder 35B) on Kaggle's GPUs. Use it in Claude Code or any OpenAI-compatible app. | [free-gpu-kaggle](free-gpu-kaggle/) |
+| 🪂 **Skydive Mac only? Windows lo free** | Top 4 free open-source alternatives to OpenAI Skydive (Freefall, Opensky, DeskDive, Localdive): stars, OS, setup steps and safety rules. PDF guide. | [skydive-alternatives](skydive-alternatives/) |
 
 ## 💻 Full projects (separate repos)
 
